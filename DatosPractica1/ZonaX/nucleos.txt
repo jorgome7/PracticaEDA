@@ -1,0 +1,954 @@
+1884;Abajas
+1863;Bárcena de Bureba
+1955;Aguas Cándidas
+2013;Quintanaopio
+1990;Río Quintanilla
+2086;Aguilar de Bureba
+2146;Albillos
+2206;Alcocero de Mola
+2442;Barrio de Bricia
+2496;Bricia
+2389;Campino de Bricia
+1552;Cilleruelo de Bricia
+2295;Linares de Bricia
+2353;Lomas de Villamediana
+2527;Montejo de Bricia
+2255;Presillas
+2265;Valderías
+2324;Villamediana de Lomas
+2505;Villanueva-Carrales
+2582;Higón
+2704;Quintanilla de Santa Gadea
+2660;Santa Gadea de Alfoz
+2743;Altable
+3080;Ahedo del Butrón
+3033;Dobro
+2847;Escóbados de Abajo
+2879;Escóbados de Arriba
+60863;Huidobro
+2953;Pesadas de Burgos
+3045;Porquera del Butrón
+3072;Quintanilla Colina
+3109;Tubilleja de Ebro
+3122;Tudanca de Ebro
+2924;Villaescusa del Butrón
+2802;Villalta
+3168;Ameyugo
+3449;Arcos de la Llana
+3316;Villanueva Matamala
+3596;Arenillas de Riopisuerga
+3799;Arija
+4176;Agés
+3925;Arlanzón
+3974;Galarde
+4107;Santovenia de Oca
+4020;Villamórico
+4006;Zalduendo
+4212;Arraya de Oca
+4291;Atapuerca
+4356;Olmos de Atapuerca
+4458;Quintanilla
+4425;San Juan
+4482;Sopeña
+4402;San Quirce
+4719;Los Balbases
+4862;Bañuelos de Bureba
+4906;Barrio de Muñó
+5156;Barrio de Díaz Ruiz
+5106;Los Barrios de Bureba
+5198;Solduengo de Bureba
+4967;Terrazos
+5011;Las Vesgas
+5308;Barrios de Colina
+5291;Hiniestra
+5271;San Juan de Ortega
+5887;Arcellares del Tozo
+5868;Barrio Panizares
+5766;Basconcillos del Tozo
+5488;Fuente Urbel
+5812;Hoyos del Tozo
+5411;La Piedra
+5708;Prádanos del Tozo
+5584;La Rad
+5636;San Mamés de Abar
+5463;Santa Cruz del Tozo
+5522;Talamillo del Tozo
+5662;Trashaedo
+5921;San Pedro del Monte
+6144;Belorado
+6003;Eterna
+6311;Loranquillo
+6021;Puras de Villafranca
+6348;Quintanaloranco
+6044;San Miguel de Pedroso
+6293;Castil de Carrias
+6515;Berberana
+6415;Valpuesta
+6603;Berzosa de Bureba
+6643;Bozoó
+6652;Portilla
+6670;Villanueva Soportilla
+7023;Briviesca
+7205;Cameno
+7243;Quintanillabón
+6770;Revillagodos
+6796;Valdazo
+7411;Buniel
+9339;Burgos
+9276;Castañares
+8252;Cortes
+11853;Cótar
+11241;Villafría
+11735;Villagonzalo-Arenas
+10912;Villalonquéjar
+11642;Villatoro
+9314;Ventilla - Villayuda
+11394;Villímar
+12017;Busto de Bureba
+12163;Cavia
+12201;Cantabrana
+12327;Arconada
+12319;Valdearnedo
+12299;Carcedo de Bureba
+12277;Quintanaurria
+12499;Carcedo de Burgos
+12374;Modúbar de la Cuesta
+12644;Cardeñadijo
+12982;Urbanización Fuentes Blancas
+12833;Cardeñajimeno
+12921;San Medel
+13047;Cardeñuela Riopico
+13069;Villalval
+13081;Carrias
+13117;Cascajares de Bureba
+13189;Castellanos de Castro
+13244;Castil de Peones
+13360;Castrillo del Val
+13299;Base Militar Cid Campeador de Castrillo del Val
+13278;Cerca de Santa Eugenia
+13486;Urbanización los Tomillares
+12535;San Pedro de Cardeña
+13568;Castrillo de Riopisuerga
+13625;Hinojal de Riopisuerga
+13704;Castrillo Mota de Judíos
+14105;Castrojeriz
+13976;Hinestrosa
+13817;Valbonilla
+13878;Vallunquera
+14307;Villasilos
+14373;Villaveta
+14501;Cayuela
+14443;Villamiel de Muñó
+14568;Celada del Camino
+14794;Cerezo de Río Tirón
+14921;Cerratón de Juarros
+14931;San Otero
+14890;Turrientes
+14995;Cillaperlata
+15199;Cogollos
+15364;Cubo de Bureba
+15410;Encío
+15426;Moriana
+60860;Obarenes
+15462;Espinosa del Camino
+16133;Bárcenas
+15889;Espinosa de los Monteros
+14517;Para
+15870;Quintana de los Prados
+15770;Santa Olalla
+16321;Río de la Sía
+16301;Río de Lunada
+16266;Río Trueba
+16174;Rioseco
+16488;Arenillas de Muñó
+16798;Arroyo de Muñó
+16929;Estépar
+17164;Hormaza
+16619;Mazuelo de Muñó
+17070;Medinilla de la Dehesa
+16544;Pedrosa de Muñó
+16734;Quintanilla Somuñó
+17015;Vilvestre de Muñó
+17115;Villagutiérrez
+16842;Villavieja de Muñó
+17248;Frandovínez
+17363;Fresneda de la Sierra Tirón
+17433;Fresneña
+17393;San Cristóbal del Monte
+17461;Villamayor del Río
+17505;Fresno de Río Tirón
+17565;Fresno de Rodilla
+17688;Frías
+17841;Quintanaseca
+17608;Tobera
+17940;Calzada de Bureba
+17923;La Estación
+17970;Fuentebureba
+18036;Ahedo de Bureba
+18007;Caborredondo
+18028;Galbarros
+18043;San Pedro de la Hoz
+18112;Grijalba
+18182;Grisaleña
+18224;Hontanas
+18304;Hontoria de la Cantera
+18438;Borcos
+18493;Espinosilla de San Bartolomé
+18462;La Parte
+18393;Solano
+18515;Hornillos del Camino
+18607;Huérmeces
+18725;Quintanilla Pedro Abarca
+18645;Ruyales del Páramo
+18704;San Pantaleón del Páramo
+18780;Congosto
+18867;Fuencaliente de Puerta
+18995;Humada
+18835;Ordejón de Abajo
+18784;Ordejón de Arriba
+18894;San Martín de Humada
+18960;Villamartín de Villadiego
+19065;Las Mijaradas
+19044;Hurones
+19422;Cueva de Juarros
+19479;Cuzcurrita de Juarros
+19452;Espinosa de Juarros
+19756;Ibeas de Juarros
+19354;Modúbar de San Cibrián
+19602;Mozoncillo de Juarros
+19533;Salgüero de Juarros
+650;San Millán de Juarros
+19292;Santa Cruz de Juarros
+19136;Cabañas de Juarros
+19173;Matalindo de Juarros
+19890;Iglesias
+20222;Cañizar de Argaño
+20009;Isar
+20128;Palacios de Benaver
+20299;Villorejo
+20394;Itero del Castillo
+20790;Castrobarto
+20702;Colina
+20461;Cubillos de Losa
+20872;Las Eras
+20925;Lastras de las Eras
+20496;Tabliega
+20537;Villalacre
+20648;Villatarás
+20582;Villaventín
+21126;Mijala
+20983;Murita
+21079;Villalba de Losa
+56090;Villota
+21105;Zaballa
+21260;Arroyo de San Zadornil
+21239;San Millán de San Zadornil
+21194;San Zadornil
+21177;Villafría de San Zadornil
+21339;Llano de Bureba
+21410;Manciles
+21470;Mazuela
+23641;Angosto
+22386;Bóveda de la Rivera
+21841;Bustillo de Medina
+23275;La Cerca
+21962;Criales
+23070;Gobantes
+22340;Medina de Pomar
+22137;Betarrés
+22277;Villacobos
+22418;Urbanización Villamar
+23331;Momediano
+21779;Moneo
+23358;Návagos
+23595;Oteo
+55861;Robredo de Losa
+23478;Paresotas
+23094;Perex
+22818;Pomar
+22259;Quintanamacé
+23579;Recuenco
+23540;La Riba
+22837;Rosales
+23496;Rosío
+23419;Salinas de Rosío
+23387;Santurde
+22967;Torres de Medina
+21876;El Vado
+21950;Villacomparada
+23272;Villamor
+21700;Villarán
+23153;Villate
+23185;Villatomil
+23006;Miñón
+23118;Villamezán
+23885;Melgar de Fernamental
+24074;San Llorente de la Vega
+24185;Santa María Ananúñez
+24221;Tagarrosa
+24143;Valtierra de Riopisuerga
+24945;Ael
+24997;Almendres
+24872;Baíllo
+24939;Casares
+24749;Cebolleros
+24609;Extramiana
+25029;Hierro
+24922;Lechedo
+24345;Mijangos
+24445;Nofuentes
+25013;Paralacuesta
+24882;Pradolamata
+24913;Quintana-Entrepeñas
+24809;Quintanalacuesta
+24844;Quintanilla-Montecabezas
+24782;Las Quintanillas
+24972;San Cristóbal de Almendres
+24383;Santa Coloma
+24539;Urria
+24732;Valdelacuesta
+25001;Valmayor de Cuesta Urria
+24680;Villamagrín
+24532;Villapanillo
+24694;Villavedeo
+26178;Agüera
+25384;Baranda
+25212;Bárcena de Pienza
+25456;Barcenillas del Ribero
+25973;Bercedo
+25602;Cuestahedo
+25245;Gayangos
+25882;Edesa
+25701;Loma
+25931;Montecillo
+26108;Noceco
+25475;Quintanahedo
+25153;Quintanilla de Pienza
+25856;Quintanilla Sopeña
+25328;Revilla de Pienza
+26223;San Pelayo
+25553;Villalázara
+25773;Villasante
+27256;Barcenillas de Cerezos
+26577;Bedón
+26434;Butrera
+26402;Cogullos
+26727;Cornejo
+26837;Cueva
+26918;Entrambosríos
+26447;Ahedo de Linares
+26788;Hornillalastra
+26968;Hornillalatorre
+26585;Hornillayuso
+26481;Linares
+26317;Nela
+26852;La Parte de Sotoscueva
+26525;Pereda
+27182;Quintanilla del Rebollar
+27005;Quintanilla de Sotoscueva
+26362;Quintanilla Valdebodres
+27065;Quisicedo
+27231;El Rebollar
+27280;Redondo
+26334;Sobrepeña
+26982;Vallejo
+27135;Villabáscones
+26681;Villamartín de Sotoscueva
+27388;Brizuela
+60861;Busnela
+27635;Cidad de Valdeporres
+27771;Dosante
+27841;Ahedo de las Pueblas
+27369;Leva
+27682;Pedrosa de Valdeporres
+27468;Puentedey
+27519;Quintanabaldo
+27773;Robredo de las Pueblas
+27815;Rozas
+27531;San Martín de las Ollas
+27797;San Martín de Porres
+27593;Santelices
+27425;Villavés
+28316;El Almiñé
+28248;Arroyo de Valdivielso
+28060;Condado
+28091;Hoz de Valdivielso
+27998;Panizares
+28156;Población de Valdivielso
+28461;Puente Arenas
+28348;Quecedo de Valdivielso
+28422;Quintana de Valdivielso
+28266;Santa Olalla de Valdivielso
+28219;Tartalés de los Montes
+28202;Toba de Valdivielso
+28527;Valdenoceda
+28145;Valhermosa
+28582;Ayuelas
+28603;Guinicio
+28669;Miraveche
+28740;Cojóbar
+28839;Modúbar de la Emparedada
+28979;Monasterio de Rodilla
+29023;Santa Marina
+29158;Montorio
+29268;Navas de Bureba
+29320;Olmillos de Muñó
+29721;La Aldea
+29938;Barcina de los Montes
+30042;Bentretea
+29816;Castellanos de Bureba
+30252;Cereceda
+29654;Cornudilla
+29446;Hermosilla
+29777;La Molina del Portillo de Busto
+30114;Oña
+29575;La Parte de Bureba
+30074;Penches
+29873;Pino de Bureba
+30003;Terminón
+30208;Villanueva de los Montes
+29778;Zangandez
+30336;Orbaneja Riopico
+30291;Quintanilla Riopico
+30408;Padilla de Abajo
+30498;Padilla de Arriba
+30553;Padrones de Bureba
+30579;Palacios de Riopisuerga
+30660;Palazuelos de la Sierra
+30761;Palazuelos de Muñó
+30984;El Hormiguero
+30930;Pampliega
+31015;Santiuste
+31007;Torrepadierne
+31191;Pancorbo
+31264;Cubilla de la Sierra
+31328;Ranera
+31384;Valderrama
+31435;Pedrosa del Páramo
+31569;Pedrosa del Príncipe
+31821;Lodoso
+31659;Marmellar de Abajo
+31723;Pedrosa de Río Úrbel
+31887;San Pedro Samuel
+31935;Piérnigas
+32061;Pineda de la Sierra
+32191;Castil de Lences
+32153;Lences de Bureba
+32337;Poza de la Sal
+32426;Prádanos de Bureba
+32710;Garganchón
+32590;Pradoluengo
+32872;Presencio
+32994;Quintanabureba
+33111;Marcillo
+33072;Quintanaélez
+33120;Quintanilla Cabe Soto
+33138;Soto de Bureba
+33202;Quintanaortuño
+33355;Quintanapalla
+33448;Quintanavides
+33549;Las Quintanillas
+33623;Santa María Tajadura
+33596;Villarmentero
+33664;Quintanilla San García
+33782;Quintanilla Vivar
+33875;Vivar del Cid
+33962;Alarcia
+34000;Rábanos
+34012;Villamudria
+34039;Rabé de las Calzadas
+34104;Quintanilla del Monte en Rioja
+34138;Redecilla del Campo
+34170;Reinoso de Bureba
+34208;Quintanalara
+34273;Revilla del Campo
+34520;Urbanización El Encinar de Humienta
+34359;Humienta
+34545;Olmosalbos
+34453;Revillarruz
+34587;Rezmondo
+34699;Quintanilla Cabe Rojas
+34661;Rojas
+34811;Rubena
+34910;Rublacedo de Abajo
+34881;Rublacedo de Arriba
+34999;Herrera de Valdivielso
+34942;Hozabejas
+35028;Huéspeda
+35014;Madrid de las Caderechas
+34978;Ojeda
+34966;Rucandio
+35074;Salas de Bureba
+35143;Saldaña de Burgos
+35234;Ventas de Saldaña
+35340;Buezo
+35362;Revillalcón
+35322;Salinillas de Bureba
+35408;San Adrián de Juarros
+35510;Quintanilla de las Carretas
+35554;San Mamés de Burgos
+2824;Santa Cruz del Valle Urbión
+35717;Santa Gadea del Cid
+35785;Piedrahíta de Juarros
+35825;Santa María del Invierno
+35914;Santa María Ribarredonda
+36018;Santa Olalla de Bureba
+36067;Espinosa del Monte
+36082;San Clemente del Valle
+36039;San Vicente del Valle
+36316;Ayoluengo
+36415;Lorilla
+36119;Moradillo del Castillo
+36167;San Andrés de Montearados
+36106;Santa Coloma del Rudrón
+36414;Sargentes de la Lora
+36252;Valdeajos de la Lora
+36539;Sarracín
+36672;Castrillo de Murcia
+36955;Citores del Páramo
+37015;Olmillos de Sasamón
+37242;Sasamón
+36808;Villandiego
+37366;Villasidro
+36765;Yudego
+37412;Mahallos
+37443;Sordillos
+37508;Sotragero
+38355;Amaya
+37781;Barrio de San Felices
+37981;Cañizar de Amaya
+38274;Cuevas de Amaya
+37618;Guadilla de Villamar
+38212;Peones
+37710;Quintanilla de Río Fresno
+38438;Rebolledillo de la Orden
+38149;Salazar de Amaya
+38093;Sotovellanos
+37870;Sotresgudo
+38521;Susinos del Páramo
+38561;Tamarón
+38700;Tardajos
+38799;Tinieblas de la Sierra
+38860;Tobar
+38951;Tosantos
+39362;Arroyuelo
+39320;Cadiñanos
+38997;Palazuelos de Cuesta Urría
+39253;Santotís
+39021;Tartalés de Cilla
+39098;Trespaderne
+39211;Virués
+39471;Bañuelos del Rudrón
+39653;Covanera
+39731;San Felices del Rudrón
+39582;El Molino
+39596;Tablada del Rudrón
+39519;Tubilla del Agua
+39806;La Nuez de Arriba
+39878;Quintana del Pino
+39907;Úrbel del Castillo
+40042;Valdorros
+40138;Valmala
+40202;Vallarta de Bureba
+40369;Argés
+40320;Arreba
+40321;Cidad de Ebro
+40453;Consortes
+40397;Crespos
+40445;Cueva de Manzanedo
+789;Manzanedillo
+40420;Manzanedo
+40468;Peñalba de Manzanedo
+40305;Población de Arreba
+40358;Rioseco
+40486;San Martín del Rojo
+40385;San Miguel de Cornezuelo
+40272;Vallejo de Manzanedo
+40492;Villasopliz
+40794;La Abadía
+40768;Ahedo de Angulo
+40788;Cozuela
+40762;Encima Angulo
+40775;Las Fuentes
+60862;Martijana
+40617;Oseguera
+40968;Barruso
+40966;Mediavilla
+40966;San Esteban
+40973;Santa María Egipciaca
+40967;La Carta
+41654;Arceo
+41691;Angostina
+41807;Artieta
+41847;Berrandúlez
+40608;Las Arenas de Ayega
+42128;Arza
+40712;La Azuela
+42102;Orrantia
+42065;San Pelayo
+41600;Barrasa
+42253;Antuñano
+42145;Bárcena
+42272;El Berrón
+42283;Bortedo
+40529;Burceña
+41916;La Llosa
+41997;Sobreviñas
+40880;Cadagua
+40870;Estación de Cadagua
+41906;Las Bárcenas
+41850;Campillo de Mena
+41771;Caniego
+41772;Cristantes
+41760;La Mata
+41772;Santiuste
+41766;Carrasquedo
+40990;Ciella
+41131;Cilieza
+41144;Las Bárcenas
+41443;Cirión
+41145;La Roza
+41617;Concejero
+41375;Los Paradores de Concejero
+41589;La Ribera
+41449;Covides
+41658;Mercadillo (Covides)
+41763;Cerezo
+41833;Entrambasaguas
+40641;Las Islas
+41683;Mercadillo (Entrambasaguas)
+41793;Urbanización el Mirador
+42167;Las Campas
+42290;Las Cuevas
+42238;Gijano
+40578;Nocedal
+42193;Urbanización Vallehermoso
+60828;Haedillo
+42005;Hornes
+41949;Palacio de Hornes
+41706;Hoz de Mena
+41339;Medio
+41376;Sobrado
+40535;Vía
+41332;Laya
+41175;Leciñana de Mena
+41005;Lezana de Mena
+41093;Lorcio
+41895;Llano de Mena
+41961;Maltrana
+41951;Maltranilla
+41679;Medianas
+41890;Menamayor
+41674;El Crucero
+41690;Montiano
+42127;Las Campas
+42080;Cereceda
+42130;Nava de Mena
+42247;Pantano
+38906;Tarriba
+42275;La Vega de Nava
+42160;La Tapia
+42146;Opio
+41734;Ordejón de Mena
+41168;Ovilla
+42094;Barrio Abajo
+42081;Barrio Arriba
+42061;San Bartolomé
+42022;La Presilla
+42036;Ribota de Ordunte
+42020;Río de Mena
+41627;Ro
+41825;Santa Cruz de Mena
+41404;Araduenga
+41307;Santa María del Llano de Tudela
+40665;Santa Olaja
+42256;La Cayuela
+42162;Santecilla
+40729;La Llana
+41153;Luengas
+41158;Santiago de Tudela
+40809;Barriolaza
+40805;Casadilla
+40802;Estación de Vigo Siones
+40812;Palacio
+40832;Los Portales
+40846;Quintanilla de Siones
+40837;San Martín
+40929;Las Casetas
+40939;San Alberto
+40918;Sopeñano
+41448;Los Paradores de Taranco
+41744;Taranco
+42052;Ungo
+41087;Vallejo de Mena
+40861;Vallejuelo
+40526;Valluerca
+41765;Ventades
+41996;Viérgol
+40828;El Vigo
+41497;Villanueva de Mena
+41511;Villasana de Mena
+41074;Villasuso de Mena
+41148;Barrio de Cantonad
+41320;Los Paradores de Vivanco
+41248;San Juan
+41166;Urbaneja
+41141;Señorío de Vivanco
+42425;Cueva Cardiel
+42313;Mozoncillo de Oca
+42393;Villalbos
+42411;Villalmondar
+42347;Villalómez
+42371;Villanasur Río de Oca
+42810;Barcina del Barco
+43324;Bascuñuelos
+43185;Cormenzana
+42547;Cuezva
+43162;Gabanes
+42704;Garoña
+43481;Hedeso
+43429;Herrán
+43285;Leciñana de Tobalina
+43123;Lomana
+43221;Lozares de Tobalina
+42851;Mijaralengua
+42589;Montejo de Cebas
+42626;Montejo de San Miguel
+42511;Orbañanos
+43606;La Orden de Tobalina
+43254;Pajares
+42712;Pangusión
+43643;Pedrosa de Tobalina
+43542;La Prada
+43279;Promediano
+43064;Quintana Martín Galíndez
+42890;Quintana María
+43355;Ranedo
+43434;La Revilla de Herrán
+43641;Rufrancos
+42773;San Martín de Don
+42632;Santa María de Garoña
+42929;Santocildes
+42531;Tobalinilla
+43700;Valujera
+43504;Las Viadas
+43004;Villaescusa de Tobalina
+44323;Argomedo
+44016;Arnedo
+43983;Bezana
+44376;Castrillo de Bezana
+44131;Cilleruelo de Bezana
+43922;Cubillos del Rojo
+44186;Herbosa
+43891;Hoz de Arreba
+43832;Lándraves
+44048;Montoto
+43819;Munilla
+43863;Pradilla de Hoz de Arreba
+44319;Quintanaentello
+44018;Quintanilla San Román
+44353;Riaño
+44105;San Cibrián
+44264;San Vicente de Villamezán
+44094;Soncillo
+43992;Torres de Abajo
+43723;Villabáscones de Bezana
+44093;Villamediana de San Román
+44287;Virtus
+44551;Corralejo de Valdelucio
+44444;Mundilla
+44582;Pedrosa de Valdelucio
+44484;Solanas de Valdelucio
+44715;Ailanes
+44704;Barrio la Cuesta
+44736;Báscones de Zamanzas
+44665;Gallejones
+44688;Robredo de Zamanzas
+44635;Villanueva-Rampalay
+44768;Valluércanes
+44844;La Vid de Bureba
+44896;Vileña
+46460;Acedillo
+45834;Arenillas de Villadiego
+46646;Barrios de Villadiego
+45939;Barruelo de Villadiego
+46513;Boada de Villadiego
+46360;Brulles
+46006;Bustillo del Páramo
+45381;Castromorca
+46579;Coculina
+46904;Fuencivil
+45984;Hormazuela
+46062;Melgosa de Villadiego
+45304;Olmos de la Picaza
+46769;Palazuelos de Villadiego
+46684;Quintanilla de la Presa
+46937;Rioparaíso
+46202;Sandoval de la Reina
+46081;Tablada de Villadiego
+45716;Tapia
+46983;San Miguel
+47055;Santa Cruz
+47011;Santiago
+45552;Villadiego
+46219;Villahernando
+45201;Villahizán de Treviño
+46432;Villalbilla de Villadiego
+45803;Villalibado
+45346;Villanoño
+45454;Villanueva de Odra
+46833;Villanueva de Puerta
+45887;Villaute
+46748;Villavedón
+46315;Villusto
+47098;Quintanilla del Monte en Juarros
+47139;Villaescusa La Solana
+47119;Villaescusa la Sombría
+47260;Ocón de Villafranca
+47235;Villafranca Montes de Oca
+47387;Ezquerra
+47303;Santa Olalla del Valle
+47356;Villagalijo
+47709;Villagonzalo Pedernales
+47946;Renuncio
+48011;Villacienzo
+48165;Villalbilla de Burgos
+48340;Villaldemiro
+48422;Villamayor de Treviño
+48494;Villambistia
+48540;Villamiel de la Sierra
+48624;Villafuertes
+48706;Villangómez
+48813;Villanueva de Argaño
+48882;Villanueva de Teba
+48941;Villaquirán de la Puebla
+49024;Villanueva de las Carretas
+48997;La Estación
+49054;Villaquirán de los Infantes
+49223;Villariezo
+49370;Villasandino
+49552;Urrez
+49676;Villasur de Herreros
+49760;Villayerno Morquillas
+49839;Villazopeque
+49952;Villamorón
+49918;Villegas
+49994;Mazueco
+50030;Zarzosa de Río Pisuerga
+50112;Zuñeda
+50427;Avellanosa del Páramo
+50648;Las Celadas
+50214;Mansilla de Burgos
+50475;Miñón de Santibáñez
+50314;La Nuez de Abajo
+50352;Las Rebolledas
+50646;Ros
+50540;Santibáñez Zarzaguda
+50694;Los Tremellos
+50268;Zúmel
+50992;La Aldea
+51169;Andino
+52322;Barriosuso
+50885;Barruelo
+50955;Bisjueces
+52053;Bocos
+52158;Campo
+51992;Casillas
+52166;Céspedes
+51668;Cigüenza
+51873;Escanduso
+51968;Escaño
+52338;Fresnedo
+51239;Horna
+50924;Incinillas
+52031;Lechedo
+50735;Mozares
+52027;La Quintana de Rueda
+51727;Quintanilla de los Adrianos
+51765;Quintanilla Socigüenza
+52206;Salazar
+51178;Santa Cruz de Andino
+52377;Torme
+51625;Tubilla
+51811;Villacanes
+51869;Villacomparada de Rueda
+51103;Villalaín
+52270;Villanueva la Blanca
+51559;Villanueva la Lastra
+51536;Villarcayo
+51145;Villarías
+52478;Celada de la Torre
+53027;Melgosa
+52552;Riocerezo
+52740;Rioseras
+52819;Robredo Temiño
+52875;Temiño
+52961;Tobes y Rahedo
+53515;Cortiguera
+53542;Cubillo del Butrón
+53675;Escalada
+53385;Gredilla de Sedano
+53288;Moradillo de Sedano
+53229;Mozuelos de Sedano
+53143;Nidáguila
+53445;Nocedo
+53762;Orbaneja del Castillo
+53580;Pesquera de Ebro
+53266;Quintanaloma
+53611;Quintanilla-Escalada
+53361;Sedano
+53191;Terradillos de Sedano
+53782;Turzo
+53460;Valdelateja
+54890;La Cabañuela
+54610;Castrillo de Rucios
+54181;Celadilla-Sotobrín
+54993;Cernégula
+54562;Cobos Junto a la Molina
+54499;Gredilla la Polera
+54789;Hontomín
+54859;Lermilla
+54930;Masa
+54589;Mata
+54459;La Molina de Ubierna
+54370;Peñahorada
+53846;Quintanarrío
+54716;Quintanarruz
+54782;Quintanilla Sobresierra
+54642;Robredo-Sobresierra
+54409;San Martín de Ubierna
+53962;Sotopalacios
+54309;Ubierna
+54543;Villalbilla Sobresierra
+54017;Villanueva de Río Ubierna
+54217;Villaverde Peñahorada
+55370;Arroyal
+55420;Marmellar de Arriba
+55270;Páramo del Arroyo
+55176;Quintanadueñas
+55315;Villarmero
+55705;Aostri de Losa
+56097;Barriga
+56298;Calzada
+56728;Castresana
+55682;Castriciones
+55720;Fresno de Losa
+55570;Hozalla
+56636;Lastras de la Torre
+56206;Lastras de Teza
+56274;Llorengoz
+55632;Mambliga
+56438;Quincoces de Yuso
+55587;Quintanilla la Ojada
+56880;Relloso
+55848;San Martín de Losa
+55781;Río de Losa
+56079;San Llorente
+55660;San Pantaleón de Losa
+56167;Teza de Losa
+56805;Villabasil
+56047;Villacián
+55748;Villalambrús
+55600;Villaluenga
+56029;Villaño
+56675;Vescolides
