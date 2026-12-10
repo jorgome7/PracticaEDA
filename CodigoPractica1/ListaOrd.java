@@ -36,8 +36,7 @@ public class ListaOrd {
         v[n]=c;
         posicion[c]=n;
         n++;
-        
-
+    
      
     }
 
