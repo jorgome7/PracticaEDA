@@ -31,13 +31,26 @@ public class ListaOrd {
             return false;
     }
 
-    //Añade en el cruce a v en la posicion correcta
-    public void add (int c){
-        v[n]=c;
-        posicion[c]=n;
-        n++;
-    
-     
+    //Sube el elemento en la posición i mientras que sea menor que su padre
+    public void subir(int i){
+        while(i>0){
+            int padre = (i-1)/2;
+            if( dist[v[i]] < dist[v[padre]]){
+                intercambiar(i,padre);
+                i=padre;
+            } else {
+                break;
+            }
+        }
+    }
+
+    public void intercambiar (int i, int j){
+        int tmp = v[i];
+        v[i]=v[j];
+        v[j]=tmp;
+
+        posicion[v[i]]=i;
+        posicion[v[j]]=j;
     }
 
     // Te devuelve y elimina el cruce con menor distancia (el último)
@@ -48,17 +61,9 @@ public class ListaOrd {
 
     //Actualizar posición del cruce c tras disminuit dist[c]
     public void actualizar(int c){
-        int i=0;
-        while(i<n && v[i] != c){    //Buscamos en que indice está el cruce
-            i++;
+        if (posicion[c] == -1){
+            
         }
-
-        while(i<n-1 && dist[v[i+1]]>= dist[c] ){
-            v[i]=v[i+1];    //El de la derecha pasa a estar a la izquieda
-            i++;
-        }
-
-        v[i]=c;
     }
 
     
