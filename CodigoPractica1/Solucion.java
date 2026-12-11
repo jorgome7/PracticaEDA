@@ -65,18 +65,10 @@ public class Solucion extends SolucionAbs{
 
         ListaOrd Q = new ListaOrd (dist);
 
-        for(int i=0; i<n; i++){
-            Q.add(i);
-        }
-
         Q.actualizar(origen);
 
         while(!Q.esVacio()){
             int minimo = Q.extraerMin();
-
-            if (dist[minimo] == Double.MAX_VALUE) {
-                break;
-            }
 
             for (int i=0; i<ady[minimo].size();i++){
                 Tramo tramo = ady[minimo].get(i);
