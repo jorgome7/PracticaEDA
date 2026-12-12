@@ -40,14 +40,14 @@ public class Solucion extends SolucionAbs{
             int indice_cruce=-1;
             for(int j=0; j < cruces.size(); j++){
                 Cruce c = cruces.get(j);
-                 double dlat = c.lat - servicio.lat;
-                if (dlat * dlat >= dis_min) 
-                    continue;
-                distancia = DistQ2(servicio.lon, servicio.lat, c.lon, c.lat);
-                if(distancia < dis_min){
-                    dis_min=distancia;
-                    indice_cruce=j;
-                }
+                double dlat = c.lat - servicio.lat;
+                if (dlat * dlat < dis_min){
+                    distancia = DistQ2(servicio.lon, servicio.lat, c.lon, c.lat);
+                    if(distancia < dis_min){
+                        dis_min=distancia;
+                        indice_cruce=j;
+                    }
+                } 
             }
             servicio.setCruce(indice_cruce);
         }
