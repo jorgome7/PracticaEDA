@@ -105,7 +105,11 @@ public class ListaOrd {
         return min;  
     }
 
-   
-
-    
+    // Vacía el montículo limpiando solo los elementos que quedaron dentro
+    public void limpiar() {
+        for (int i = 0; i < n; i++) {
+            posicion_v[v[i]] = -1;
+        }
+        n = 0;
+    }
 }

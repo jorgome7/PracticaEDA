@@ -40,6 +40,9 @@ public class Solucion extends SolucionAbs{
             int indice_cruce=-1;
             for(int j=0; j < cruces.size(); j++){
                 Cruce c = cruces.get(j);
+                 double dlat = c.lat - servicio.lat;
+                if (dlat * dlat >= dis_min) 
+                    continue;
                 distancia = DistQ2(servicio.lon, servicio.lat, c.lon, c.lat);
                 if(distancia < dis_min){
                     dis_min=distancia;
@@ -88,30 +91,74 @@ public class Solucion extends SolucionAbs{
     @Override 
     public void Problema2(List<Tramo>[] ady){
         
-        // Recorremos todos los nucleos para ir asignadoles un servicio
-        for(int i=0; i<nucleos.size(); i++){
-            Nucleo nucleo = nucleos.get(i);
+         int n = ady.length;
 
-            // Saco las distancias que hay desde el cruce del nucleo al resto de cruces
-            double [] dist= Dijkstra(ady, nucleo.indCruce);
+        // 1. Marcamos en qué cruce está cada servicio (-1 si no hay servicio en ese cruce)
+        int[] servEnCruce = new int[n];
+        for (int i = 0; i < n; i++) {
+            servEnCruce[i] = -1;
+        }
+        for (int j = 0; j < servicios.size(); j++) {
+            int c = servicios.get(j).getCruce();
+            if (servEnCruce[c] == -1) { // Si dos servicios coinciden en el mismo cruce, gana el primero
+                servEnCruce[c] = j;
+            }
+        }
 
-            //Buscamos cual es el servicios con menos tiempo
-            double tiempo_min = Double.POSITIVE_INFINITY;
-            int indice_min=-1;
-            for(int j=0; j<servicios.size(); j++){
-                Servicio servi = servicios.get(j);
-                int cruceServicio = servi.getCruce(); //Cruce donde está el servicio
+        // 2. Creamos dist, Q y tocados UNA sola vez para reutilizarlos en todos los núcleos
+        double[] dist = new double[n];
+        for (int i = 0; i < n; i++) {
+            dist[i] = Double.MAX_VALUE;
+        }
+        ListaOrd Q = new ListaOrd(dist);
+        int[] tocados = new int[n];
 
-                if (dist[cruceServicio] < Double.MAX_VALUE && dist[cruceServicio] < tiempo_min) {
-                    tiempo_min = dist[cruceServicio];
-                    indice_min = j;
+        // 3. Para cada núcleo, lanzamos Dijkstra normal y paramos al encontrar el 1er servicio
+        for (int k = 0; k < nucleos.size(); k++) {
+            Nucleo nucleo = nucleos.get(k);
+            int origen = nucleo.indCruce;
+            int numTocados = 0;
+
+            dist[origen] = 0;
+            tocados[numTocados++] = origen;
+            Q.actualizar(origen);
+
+            int indServicio = -1;
+            double tiempoMin = Double.POSITIVE_INFINITY;
+
+            while (!Q.esVacio()) {
+                int minimo = Q.extraerMin();
+
+                // PARADA TEMPRANA: el primer servicio que sale de Q es el más cercano
+                if (servEnCruce[minimo] != -1) {
+                    indServicio = servEnCruce[minimo];
+                    tiempoMin = dist[minimo];
+                    break;
+                }
+
+                for (int i = 0; i < ady[minimo].size(); i++) {
+                    Tramo tramo = ady[minimo].get(i);
+                    int destino = tramo.des;
+                    double distancia2 = dist[minimo] + tramo.tpo;
+
+                    if (distancia2 < dist[destino]) {
+                        if (dist[destino] == Double.MAX_VALUE) {
+                            tocados[numTocados++] = destino; // Apuntamos este cruce para limpiarlo luego
+                        }
+                        dist[destino] = distancia2;
+                        Q.actualizar(destino);
+                    }
                 }
             }
 
-            nucleo.setServicio(indice_min,tiempo_min);
+            nucleo.setServicio(indServicio, tiempoMin);
+
+            // 4. Limpiamos SOLO los cruces tocados por este núcleo
+            for (int i = 0; i < numTocados; i++) {
+                dist[tocados[i]] = Double.MAX_VALUE;
+            }
+            Q.limpiar();
         }
 
     }
-
-    
 }
