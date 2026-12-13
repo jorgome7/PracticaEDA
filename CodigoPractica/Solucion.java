@@ -92,28 +92,28 @@ public class Solucion extends SolucionAbs{
     public void Problema2(List<Tramo>[] ady){
         int n = ady.length;
 
-        // 1. Marcamos los cruces que tienen servicio. La posicion es el cruce y lo que guarda el indice del servicio
+        //Marcamos los cruces que tienen servicio. La posicion es el cruce y lo que guarda el indice del servicio
         int[] servEnCruce = new int[n];
         for (int i = 0; i < n; i++){
             servEnCruce[i] = -1;
         }
         for (int j = 0; j < servicios.size(); j++){
             int c = servicios.get(j).getCruce();
-            if (servEnCruce[c] == -1){ // Si dos servicios coinciden en el mismo cruce, gana el primero
+            if (servEnCruce[c] == -1){  //Si dos servicios coinciden en el mismo cruce, gana el primero
                 servEnCruce[c] = j;
             }
         }
 
-        // 2. Creamos dist, Q para reutilizarlos en todos los núcleos
+        //Creamos dist, Q para reutilizarlos en todos los núcleos
         double[] dist = new double[n];
         for (int i = 0; i < n; i++) {
             dist[i] = Double.MAX_VALUE;
         }
         ListaOrd Q = new ListaOrd(dist);
-        // En el array de modificados se guardan las posiciones de los cruces que se ha calculado la distancia 
+        //En el array de modificados se guardan las posiciones de los cruces que se ha calculado la distancia 
         int[] modificados = new int[n];
 
-        // 3. Para cada núcleo, lanzamos Dijkstra normal y paramos al encontrar el 1er servicio
+        //Para cada núcleo, lanzamos Dijkstra normal y paramos al encontrar el 1er servicio
         for (int k = 0; k < nucleos.size(); k++) {
             Nucleo nucleo = nucleos.get(k);
             int origen = nucleo.indCruce;
@@ -130,7 +130,7 @@ public class Solucion extends SolucionAbs{
             while (!Q.esVacio()) {
                 int minimo = Q.extraerMin();  //Cruce
 
-                // PARADA TEMPRANA: el primer servicio que sale de Q es el más cercano
+                //PARADA TEMPRANA
                 if (servEnCruce[minimo] != -1) {
                     indServicio = servEnCruce[minimo];
                     tiempoMin = dist[minimo];
@@ -143,7 +143,7 @@ public class Solucion extends SolucionAbs{
                     double distancia2 = dist[minimo] + tramo.tpo;
                     if (distancia2 < dist[destino]) {
                         if (dist[destino] == Double.MAX_VALUE) {
-                            modificados[numModificados++] = destino; // Apuntamos este cruce para limpiarlo luego
+                            modificados[numModificados++] = destino; //Apuntamos este cruce para limpiarlo luego
                         }
                         dist[destino] = distancia2;
                         Q.actualizar(destino);
@@ -153,7 +153,7 @@ public class Solucion extends SolucionAbs{
 
             nucleo.setServicio(indServicio, tiempoMin);
 
-            // 4. Limpiamos solo los cruces tocados por este núcleo
+            //Limpiamos solo los cruces modificados por este núcleo
             for (int i = 0; i < numModificados; i++) {
                 dist[modificados[i]] = Double.MAX_VALUE;
             }

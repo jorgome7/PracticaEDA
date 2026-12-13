@@ -30,7 +30,7 @@ public class ListaOrd {
             return false;
     }
 
-     //Inserta el cruce c si no estaba, olo recoloca si ya estaba
+     //Inserta el cruce si no estaba, olo recoloca si ya estaba
     public void actualizar(int cruce){
         if (posicion_v[cruce] == -1){
             v[n] = cruce;
@@ -54,7 +54,7 @@ public class ListaOrd {
         }
     }
 
-    //Baja el elemento en la posicion i mientras sea mayor que alguno de sus hijos
+    //Baja el elemento en la posicion indice mientras sea mayor que alguno de sus hijos
     private void bajar(int indice) {
         while (true) {
             int hijo_izq = 2 * indice + 1;
@@ -77,7 +77,7 @@ public class ListaOrd {
         }
     }
 
-    //Intermcabia v[i] y v[j], actualizando tambien su posicion en el array posicion[]
+    //Intermcabia v[indice_i] y v[indice_j], actualizando tambien su posicion en el array posicion[]
     private void intercambiar (int indice_i, int indice_j){
         int tmp = v[indice_i];
         v[indice_i]=v[indice_j];
@@ -90,7 +90,7 @@ public class ListaOrd {
         posicion_v[cruce_j]=indice_j;
     }
 
-    // Te devuelve y elimina el cruce con menor distancia
+    //Te devuelve y elimina el cruce con menor distancia
     public int extraerMin(){
         int min = v[0];
         posicion_v[min] = -1;
@@ -105,7 +105,7 @@ public class ListaOrd {
         return min;  
     }
 
-    // Vacía el montículo limpiando solo los elementos que quedaron dentro
+    //Vacía el montículo limpiando solo los elementos que quedaron dentro
     public void limpiar() {
         for (int i = 0; i < n; i++) {
             posicion_v[v[i]] = -1;
