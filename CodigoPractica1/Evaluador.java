@@ -1,5 +1,5 @@
 /**
- * Práctica 1: Estructuras de Datos y Algoritmos
+ * Práctica 2: Estructuras de Datos y Algoritmos
  * Autor: Jorge Gómez Almaraz
  */
 
