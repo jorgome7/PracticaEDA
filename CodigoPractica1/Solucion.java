@@ -90,44 +90,45 @@ public class Solucion extends SolucionAbs{
 
     @Override 
     public void Problema2(List<Tramo>[] ady){
-        
-         int n = ady.length;
+        int n = ady.length;
 
-        // 1. Marcamos en qué cruce está cada servicio (-1 si no hay servicio en ese cruce)
+        // 1. Marcamos los cruces que tienen servicio. La posicion es el cruce y lo que guarda el indice del servicio
         int[] servEnCruce = new int[n];
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n; i++){
             servEnCruce[i] = -1;
         }
-        for (int j = 0; j < servicios.size(); j++) {
+        for (int j = 0; j < servicios.size(); j++){
             int c = servicios.get(j).getCruce();
-            if (servEnCruce[c] == -1) { // Si dos servicios coinciden en el mismo cruce, gana el primero
+            if (servEnCruce[c] == -1){ // Si dos servicios coinciden en el mismo cruce, gana el primero
                 servEnCruce[c] = j;
             }
         }
 
-        // 2. Creamos dist, Q y tocados UNA sola vez para reutilizarlos en todos los núcleos
+        // 2. Creamos dist, Q para reutilizarlos en todos los núcleos
         double[] dist = new double[n];
         for (int i = 0; i < n; i++) {
             dist[i] = Double.MAX_VALUE;
         }
         ListaOrd Q = new ListaOrd(dist);
-        int[] tocados = new int[n];
+        // En el array de modificados se guardan las posiciones de los cruces que se ha calculado la distancia 
+        int[] modificados = new int[n];
 
         // 3. Para cada núcleo, lanzamos Dijkstra normal y paramos al encontrar el 1er servicio
         for (int k = 0; k < nucleos.size(); k++) {
             Nucleo nucleo = nucleos.get(k);
             int origen = nucleo.indCruce;
-            int numTocados = 0;
+            int numModificados = 0; //Se guarda el número de cruces que se han modificados
 
+            //Empezamos a calcular las distancias del cruce origen al resto de cruces
             dist[origen] = 0;
-            tocados[numTocados++] = origen;
+            modificados[numModificados++] = origen; //Se guarda el cruce modificado
             Q.actualizar(origen);
 
             int indServicio = -1;
             double tiempoMin = Double.POSITIVE_INFINITY;
 
             while (!Q.esVacio()) {
-                int minimo = Q.extraerMin();
+                int minimo = Q.extraerMin();  //Cruce
 
                 // PARADA TEMPRANA: el primer servicio que sale de Q es el más cercano
                 if (servEnCruce[minimo] != -1) {
@@ -140,10 +141,9 @@ public class Solucion extends SolucionAbs{
                     Tramo tramo = ady[minimo].get(i);
                     int destino = tramo.des;
                     double distancia2 = dist[minimo] + tramo.tpo;
-
                     if (distancia2 < dist[destino]) {
                         if (dist[destino] == Double.MAX_VALUE) {
-                            tocados[numTocados++] = destino; // Apuntamos este cruce para limpiarlo luego
+                            modificados[numModificados++] = destino; // Apuntamos este cruce para limpiarlo luego
                         }
                         dist[destino] = distancia2;
                         Q.actualizar(destino);
@@ -153,9 +153,9 @@ public class Solucion extends SolucionAbs{
 
             nucleo.setServicio(indServicio, tiempoMin);
 
-            // 4. Limpiamos SOLO los cruces tocados por este núcleo
-            for (int i = 0; i < numTocados; i++) {
-                dist[tocados[i]] = Double.MAX_VALUE;
+            // 4. Limpiamos solo los cruces tocados por este núcleo
+            for (int i = 0; i < numModificados; i++) {
+                dist[modificados[i]] = Double.MAX_VALUE;
             }
             Q.limpiar();
         }
